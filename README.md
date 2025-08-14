@@ -2,6 +2,8 @@
 
 A high-converting landing page for the AI Empire Pack - Complete AI Agency & Software Empire Kit.
 
+This iteration focuses on a minimalist, disciplined design system: deep navy background, gold for value/price, cyan accents, and a solid red action color. No gradients or sticky/bottom CTAs.
+
 ## 🚀 Features
 
 ### 📱 **Responsive Design**
@@ -16,13 +18,15 @@ A high-converting landing page for the AI Empire Pack - Complete AI Agency & Sof
 - Scarcity and urgency triggers
 
 ### 🔥 **Key Sections**
-- **Hero Section** - Compelling headline with countdown timer
-- **Product Showcase** - Interactive image gallery with thumbnails
-- **Value Stack** - Comprehensive breakdown of ₹35L+ value
-- **Social Proof** - Real bank statements and testimonials
-- **Comparison Table** - Clear value proposition
-- **FAQ Section** - Indian-focused, trust-building questions
-- **Risk Reversal** - 30-day money-back guarantee
+- **Hero Section** — Single focus, headline + subhead + primary CTA
+- **Wall of Proof** — Combined text reviews + bank statements
+- **How It Works** — Your 3-step path to freedom
+- **Product Showcase** — Interactive gallery
+- **Value Stack** — ₹35L+ value breakdown
+- **Inner Circle** — Community/tribe positioning
+- **Comparison Table** — Offer vs alternatives
+- **FAQ** — Indian-focused objections answered
+- **Guarantee** — Dedicated risk-reversal section
 
 ### 💳 **Payment Integration**
 - Indian payment methods (UPI, GPay, PhonePe, Paytm)
@@ -38,7 +42,7 @@ A high-converting landing page for the AI Empire Pack - Complete AI Agency & Sof
 - **HTML5** - Semantic markup
 - **CSS3** - Modern styling with animations
 - **JavaScript** - Interactive features
-- **Google Fonts** - Poppins, Inter, Space Grotesk
+- **Google Fonts** - Orbitron (headings), Inter (body)
 
 ## 📁 **File Structure**
 ```
@@ -56,14 +60,14 @@ A high-converting landing page for the AI Empire Pack - Complete AI Agency & Sof
 ```
 
 ## 🎨 **Design Features**
-- **Red Theme** - Psychology-driven color scheme
-- **Modern Typography** - Professional font combinations
-- **Smooth Animations** - Engaging user interactions
-- **Trust Elements** - Security badges and guarantees
+- **Color Discipline** — Navy bg, gold = value, cyan = tech accents, red = action
+- **Modern Typography** — Orbitron for h1/h2, Inter for everything else
+- **Whitespace** — Clear section breathing room, ruthless hierarchy
+- **Trust Elements** — Security badges, bank proofs, dedicated guarantee
 
 ## 📈 **Conversion Elements**
 - Live countdown timer
-- Scarcity indicators
+- Lean urgency (countdown only)
 - Real bank statement proofs
 - Indian payment methods
 - Trust badges and guarantees
@@ -80,6 +84,8 @@ A high-converting landing page for the AI Empire Pack - Complete AI Agency & Sof
 1. Clone the repository
 2. Open `index.html` in a web browser
 3. All assets are included and ready to use
+
+Docs: see `docs/Development Plan.md` for current plan and change log.
 
 ## 📞 **Support**
 For any questions or support, contact: support@aiempirepack.com
