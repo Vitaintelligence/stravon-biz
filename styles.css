@@ -1207,12 +1207,11 @@ p {
     align-items: start;
 }
 
-/* Customer Says SVGs */
-.customersays { margin-top: 32px; }
-.customersays h3 { text-align: center; color: #F5F7FA; margin: 0 0 16px 0; }
-.customersays-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; align-items: center; }
-.customersays-item { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 16px; display: flex; align-items: center; justify-content: center; }
-.customersays-item img { width: 100%; height: auto; display: block; }
+/* Wall of Proof Logos */
+.proof-logos { margin: 24px 0 40px; }
+.proof-logos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 16px; align-items: center; }
+.proof-logo { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 16px; display: flex; align-items: center; justify-content: center; }
+.proof-logo img { width: 100%; height: auto; display: block; }
 
 .review-image {
     width: 100%;
