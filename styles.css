@@ -1823,20 +1823,13 @@ p {
     right: 0;
     background: #0f0f0f;
     border-top: 1px solid #333;
-    padding: 8px 0;
+    padding: 6px 0;
     z-index: 9998;
     box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.5);
 }
 
-.bottom-bar-content {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-}
+.bottom-bar-content { max-width: 1200px; margin: 0 auto; padding: 0 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.bottom-bar-content { justify-content: center; }
 
 .bottom-left {
     display: flex;
@@ -1935,13 +1928,15 @@ p {
     
     .stat-item strong { font-size: 1.1rem; }
     
-    .bottom-bar-content { flex-wrap: wrap; gap: 12px; justify-content: center; text-align: center; }
+    .bottom-bar-content { flex-wrap: nowrap; gap: 6px; justify-content: center; text-align: center; }
     
-    .bottom-left { width: 100%; justify-content: center; gap: 12px; }
+    .bottom-left { display: none; }
     
-    .bottom-cta-button { padding: 8px 18px; }
+    .bottom-cta-button { padding: 5px 10px; border-radius: 4px; }
     
-    .cta-text { font-size: 1rem; }
+    .cta-text { font-size: 0.8rem; letter-spacing: 0; }
+    
+    .cta-timer { display: none; }
     
     /* notification styles removed */
     
