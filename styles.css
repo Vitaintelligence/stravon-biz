@@ -1823,7 +1823,7 @@ p {
     right: 0;
     background: #0f0f0f;
     border-top: 1px solid #333;
-    padding: 10px 0;
+    padding: 8px 0;
     z-index: 9998;
     box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.5);
 }
@@ -1864,10 +1864,7 @@ p {
     100% { transform: scale(1); opacity: 1; }
 }
 
-.counter-text {
-    font-size: 0.9rem;
-    color: #00E5FF;
-}
+.counter-text { font-size: 0.8rem; color: #00E5FF; }
 
 .price-info {
     display: flex;
@@ -1875,38 +1872,16 @@ p {
     gap: 10px;
 }
 
-.original-price {
-    font-size: 1.1rem;
-    color: #999;
-    text-decoration: line-through;
-}
+.original-price { font-size: 0.95rem; color: #999; text-decoration: line-through; }
 
-.current-price {
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: #FFD34D;
-    animation: price-pulse 2s infinite;
-}
+.current-price { font-size: 1.2rem; font-weight: 800; color: #FFD34D; animation: price-pulse 2s infinite; }
 
 @keyframes price-pulse {
     0%, 100% { transform: scale(1); }
     50% { transform: scale(1.05); }
 }
 
-.bottom-cta-button {
-    background: #FF4D3D;
-    color: #fff;
-    padding: 12px 30px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 800;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 2px;
-    transition: all 0.2s ease;
-    box-shadow: 0 3px 10px rgba(255, 77, 61, 0.3);
-}
+.bottom-cta-button { background: #FF4D3D; color: #fff; padding: 10px 22px; border-radius: 6px; text-decoration: none; font-weight: 800; display: flex; flex-direction: column; align-items: center; gap: 1px; transition: all 0.2s ease; box-shadow: 0 3px 10px rgba(255, 77, 61, 0.3); }
 
 
 
@@ -1915,15 +1890,9 @@ p {
     background: #E63A2E;
 }
 
-.cta-text {
-    font-size: 1rem;
-    letter-spacing: 0.3px;
-}
+.cta-text { font-size: 0.95rem; letter-spacing: 0.2px; }
 
-.cta-timer {
-    font-size: 0.75rem;
-    opacity: 0.8;
-}
+.cta-timer { font-size: 0.7rem; opacity: 0.8; }
 
 /* Social Proof Notifications */
 /* Social proof notifications removed by request */
@@ -1943,6 +1912,8 @@ p {
 
 /* Mobile Responsiveness */
 @media (max-width: 768px) {
+    .steps { grid-template-columns: 1fr; gap: 16px; }
+    .step { padding: 18px; }
     .container {
         padding: 0 15px;
     }
@@ -1964,22 +1935,11 @@ p {
     
     .stat-item strong { font-size: 1.1rem; }
     
-    .bottom-bar-content {
-        flex-wrap: wrap;
-        gap: 15px;
-        justify-content: center;
-        text-align: center;
-    }
+    .bottom-bar-content { flex-wrap: wrap; gap: 12px; justify-content: center; text-align: center; }
     
-    .bottom-left {
-        width: 100%;
-        justify-content: center;
-        gap: 20px;
-    }
+    .bottom-left { width: 100%; justify-content: center; gap: 12px; }
     
-    .bottom-cta-button {
-    padding: 10px 25px;
-    }
+    .bottom-cta-button { padding: 8px 18px; }
     
     .cta-text { font-size: 1rem; }
     
@@ -2215,8 +2175,10 @@ p {
     
     .comparison-table th,
     .comparison-table td {
-        padding: 12px 8px;
+        padding: 10px 6px;
     }
+    .table-container { -webkit-overflow-scrolling: touch; }
+    .comparison-table { min-width: 640px; }
 }
 
 @media (max-width: 480px) {
@@ -2303,40 +2265,22 @@ p {
         font-size: 1.8rem;
     }
     
-    .mega-cta {
-        font-size: 1rem;
-        padding: 20px 30px;
-    }
+    .mega-cta { font-size: 0.95rem; padding: 16px 24px; }
     
-    .payment-options {
-        gap: 12px;
-    }
+    .payment-options { gap: 10px; }
     
-    .payment-method {
-        min-width: 60px;
-        padding: 10px 6px;
-    }
+    .payment-method { min-width: 56px; padding: 8px 6px; }
     
-    .payment-method img {
-        width: 24px;
-        height: 24px;
-        object-fit: contain;
-    }
+    .payment-method img { width: 22px; height: 22px; object-fit: contain; }
     
-    .payment-method span {
-        font-size: 0.7rem;
-    }
+    .payment-method span { font-size: 0.68rem; }
     
     /* bottom bar styles removed on mobile as well */
     
-    .comparison-table {
-        font-size: 0.8rem;
-    }
+    .comparison-table { font-size: 0.8rem; min-width: 560px; }
     
     .comparison-table th,
-    .comparison-table td {
-        padding: 8px 4px;
-    }
+    .comparison-table td { padding: 8px 4px; }
     
     .footer {
         padding: 40px 0 20px;
