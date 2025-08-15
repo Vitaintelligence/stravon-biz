@@ -529,6 +529,23 @@ p {
 }
 .leads-highlight { text-align: center; margin-top: 16px; color: #F5F7FA; opacity: 0.95; }
 .leads-highlight strong { color: #FFD34D; }
+.leads-highlight .asof { color: #9aa3ab; font-size: 0.95em; }
+.leads-sources { margin-top: 6px; color: #9aa3ab; font-size: 0.95rem; }
+
+/* Micro trust beneath CTA */
+.micro-trust { margin-top: 10px; text-align: center; }
+.trust-note { color: #9aa3ab; font-size: 0.95rem; }
+
+/* Mini avatars row */
+.mini-avatars { display: flex; gap: 14px; justify-content: center; align-items: center; margin: 14px 0 6px; flex-wrap: wrap; }
+.avatar { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.circle { width: 28px; height: 28px; border-radius: 50%; background: #151515; border: 1px solid #333; color: #FFD34D; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.85rem; }
+.caption { color: #c7d0d9; font-size: 0.8rem; }
+.started-this-week { color: #9aa3ab; font-size: 0.9rem; margin-left: 8px; }
+
+/* Mini proof line */
+.mini-proof { text-align: center; margin-top: 10px; }
+.mini-proof p { color: #c7d0d9; font-size: 0.95rem; }
 
 .trust-item { color: #00E5FF; font-size: 0.95rem; font-weight: 600; }
 .trust-item.gold { color: #FFD34D; }
