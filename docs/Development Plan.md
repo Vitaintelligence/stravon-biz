@@ -111,9 +111,9 @@ Sync & Index
   - Maintains ultra‑compact height; preserves no‑price rule on bar
 - Synced and pushed to `main`.
 
-2025‑08‑16 — Temporary CTA Link Switch + Bottom Bar Modernization
-- Switched all CTAs to `https://superprofile.bio/vp/689f7459ab29060013224103` (temporary per request)
-- Bottom bar modernized: glass blur, softer shadow, refined pulse dot, polished CTA button radius/border/shadow
+2025‑08‑16 — CTA Link Revert (Ai-empire)
+- Switched all CTAs back to `https://superprofile.bio/vp/Ai-empire` per request
+- Bottom bar modernization retained
 
 2025‑08‑16 — Hero CTA Conversion Upgrade
 - Enhanced hero CTA for higher CTR:
