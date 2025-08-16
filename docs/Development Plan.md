@@ -120,6 +120,13 @@ Sync & Index
 - Visual clean-up: solid translucent black (no gradient), subtle blur, soft top border, softer shadow
 - Mobile: reduced paddings/sizes; tightened typography for minimal obstruction
 
+2025‑08‑16 — Embedded Storytelling Copy (Conversion Boost)
+- Added `why-now-section` with a short collapsible story and 3-point reasons
+- Inserted `results-snapshot` metrics under Wall of Proof
+- Added `fit-notfit` two-column block under How It Works
+- Added `final-notice-card` above final CTA
+- All additions follow Inter/solid colors/no gradients; fully responsive
+
 2025‑08‑16 — Hero CTA Conversion Upgrade
 - Enhanced hero CTA for higher CTR:
   - Added lock icon to reinforce payment safety
