@@ -1840,13 +1840,13 @@ p {
     bottom: 0;
     left: 0;
     right: 0;
-    background: rgba(15, 15, 15, 0.85);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    background: rgba(10, 10, 10, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     border-top: 1px solid rgba(255, 255, 255, 0.06);
-    padding: 8px 0;
+    padding: 6px 0;
     z-index: 9998;
-    box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 -8px 22px rgba(0, 0, 0, 0.48);
 }
 
 .bottom-bar-content { max-width: 1200px; margin: 0 auto; padding: 0 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
@@ -1857,11 +1857,10 @@ p {
     gap: 30px;
 }
 
-.live-counter {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
+.live-counter { display: flex; align-items: center; gap: 10px; }
+.viewer-stack { display: grid; grid-template-columns: auto auto; align-items: baseline; gap: 6px; }
+.viewer-number { font-size: 1.25rem; font-weight: 900; color: #00E5FF; letter-spacing: 0.5px; }
+.viewer-label { line-height: 1.1; color: #00E5FF; opacity: 0.9; font-size: 0.9rem; }
 
 .pulse-dot { width: 10px; height: 10px; background: #00D278; border-radius: 50%; animation: pulse-dot 1.8s infinite; box-shadow: 0 0 6px rgba(0,210,120,0.8); }
 
@@ -1888,7 +1887,7 @@ p {
     50% { transform: scale(1.05); }
 }
 
-.bottom-cta-button { background: #FF4D3D; color: #fff; padding: 9px 14px; border-radius: 8px; text-decoration: none; font-weight: 800; display: flex; flex-direction: column; align-items: center; gap: 0; transition: all 0.2s ease; box-shadow: 0 6px 16px rgba(255, 77, 61, 0.3); border: 1px solid rgba(255,255,255,0.08); }
+.bottom-cta-button { background: #FF4D3D; color: #fff; padding: 8px 14px; border-radius: 10px; text-decoration: none; font-weight: 900; display: grid; grid-auto-flow: row; align-items: center; gap: 0; transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease; box-shadow: 0 10px 22px rgba(255, 77, 61, 0.35); border: 1px solid rgba(255,255,255,0.12); }
 
 
 
@@ -1897,7 +1896,7 @@ p {
     background: #E63A2E;
 }
 
-.cta-text { font-size: 0.86rem; letter-spacing: 0.2px; }
+.cta-text { font-size: 0.8rem; letter-spacing: 0.35px; }
 
 .cta-timer { font-size: 0.7rem; opacity: 0.8; }
 
@@ -1948,7 +1947,10 @@ p {
     
     .bottom-copy { font-size: 0.78rem; }
     
-    .bottom-cta-button { margin-left: auto; padding: 8px 12px; border-radius: 8px; }
+    .bottom-cta-button { margin-left: auto; padding: 6px 10px; border-radius: 10px; }
+    .viewer-number { font-size: 1.05rem; }
+    .viewer-label { font-size: 0.8rem; }
+    .bottom-copy { font-size: 0.76rem; opacity: 0.9; }
     
     .cta-text { font-size: 0.85rem; letter-spacing: 0; }
     

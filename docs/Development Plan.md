@@ -115,6 +115,11 @@ Sync & Index
 - Switched all CTAs back to `https://superprofile.bio/vp/Ai-empire` per request
 - Bottom bar modernization retained
 
+2025‑08‑16 — Bottom Bar Refinement Pass
+- Reworked bottom bar layout: live viewer stack (number + label), compact microcopy, tiny CTA on right
+- Visual clean-up: solid translucent black (no gradient), subtle blur, soft top border, softer shadow
+- Mobile: reduced paddings/sizes; tightened typography for minimal obstruction
+
 2025‑08‑16 — Hero CTA Conversion Upgrade
 - Enhanced hero CTA for higher CTR:
   - Added lock icon to reinforce payment safety
