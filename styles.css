@@ -135,13 +135,13 @@ p {
     color: #ffffff;
     font-family: 'Inter', sans-serif;
     font-weight: 800;
-    font-size: 1.2rem;
-    padding: 18px 45px;
+    font-size: 1.22rem;
+    padding: 20px 48px;
     text-decoration: none;
     border-radius: 8px;
     text-align: center;
     transition: all 0.2s ease;
-    box-shadow: 0 6px 20px rgba(255, 77, 61, 0.3);
+    box-shadow: 0 8px 28px rgba(255, 77, 61, 0.34);
     letter-spacing: 0.5px;
     border: none;
     cursor: pointer;
@@ -154,8 +154,8 @@ p {
 
 
 .cta-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(255, 77, 61, 0.4);
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 10px 30px rgba(255, 77, 61, 0.42);
     background: #E63A2E;
 }
 
@@ -444,12 +444,12 @@ p {
 
 .cta-main {
     display: block;
-    font-size: 1.5rem;
+    font-size: 1.55rem;
 }
 
 .cta-sub {
     display: block;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     opacity: 0.9;
     margin-top: 5px;
     font-weight: 400;
@@ -1038,11 +1038,30 @@ p {
 
 .primary-cta {
     margin: 2rem auto 0;
-    font-size: 1.5rem;
-    padding: 25px 50px;
+    font-size: 1.55rem;
+    padding: 26px 52px;
     display: block;
     width: fit-content;
 }
+
+/* CTA micro interactions */
+.cta-button::after {
+    content: '→';
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-weight: 900;
+    opacity: 0.85;
+}
+
+.cta-button:focus { outline: 2px solid #FFD34D; outline-offset: 3px; }
+
+/* Price note upgrade */
+.cta-offer { display: flex; gap: 12px; justify-content: center; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+.cta-offer-pill { background: rgba(255, 211, 77, 0.15); color: #FFD34D; border: 1px solid rgba(255, 211, 77, 0.5); padding: 6px 10px; border-radius: 999px; font-weight: 800; font-size: 0.95rem; }
+.cta-offer-urgency { color: #c7d0d9; font-size: 0.95rem; }
+.cta-timer-inline { font-weight: 800; color: #FF4D3D; }
 
 /* Reviews Section */
 .reviews-section { padding: 80px 0; background: transparent; }
@@ -1983,6 +2002,9 @@ p {
     #countdown { font-size: 1.4rem; }
     
     .primary-cta { font-size: 1.1rem; padding: 16px 24px; margin: 1.5rem auto 0; display: block; width: fit-content; }
+    .cta-offer { gap: 8px; }
+    .cta-offer-pill { font-size: 0.85rem; padding: 5px 9px; }
+    .cta-offer-urgency { font-size: 0.85rem; }
     
     .cta-main {
         font-size: 1.2rem;

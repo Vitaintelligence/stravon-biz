@@ -77,8 +77,11 @@
             </div>
         </div>
 
-            <a href="https://superprofile.bio/vp/Ai-empire" class="cta-button primary-cta" id="main-cta" target="_blank" rel="noopener noreferrer"><span class="cta-main">Get Instant Access</span><span class="cta-sub">Razorpay‑secured • UPI/Cards/Netbanking</span></a>
-            <div class="cta-price-note">Today only: ₹499 • one‑time</div>
+            <a href="https://superprofile.bio/vp/Ai-empire" class="cta-button primary-cta" id="main-cta" target="_blank" rel="noopener noreferrer"><span class="cta-main">Get Instant Access</span><span class="cta-sub">🔒 Razorpay‑secured • UPI/Cards/Netbanking</span></a>
+            <div class="cta-price-note cta-offer">
+                <span class="cta-offer-pill">Today only: ₹499 — lifetime access</span>
+                <span class="cta-offer-urgency">Ends in <span class="cta-timer-inline">24:00</span> • 7 spots at this price</span>
+            </div>
 
             <div class="micro-trust">
                 <span class="trust-note">Made for Indian founders. GST invoicing available on request.</span>
@@ -918,6 +921,18 @@
             initAnnouncementRotator();
             animateViewers();
             updateTimerDisplay();
+            // inline CTA timer (MM:SS for short urgency)
+            const inlineTimer = document.querySelector('.cta-timer-inline');
+            if (inlineTimer) {
+                let remaining = 24 * 60; // 24 minutes for micro-urgency
+                function renderInline() {
+                    const m = Math.floor(remaining / 60);
+                    const s = remaining % 60;
+                    inlineTimer.textContent = `${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}`;
+                }
+                renderInline();
+                setInterval(() => { if (remaining>0) { remaining--; renderInline(); } }, 1000);
+            }
         });
     </script>
 </body>

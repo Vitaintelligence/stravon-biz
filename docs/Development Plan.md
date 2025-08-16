@@ -111,4 +111,12 @@ Sync & Index
   - Maintains ultra‑compact height; preserves no‑price rule on bar
 - Synced and pushed to `main`.
 
+2025‑08‑16 — Hero CTA Conversion Upgrade
+- Enhanced hero CTA for higher CTR:
+  - Added lock icon to reinforce payment safety
+  - Upgraded "Today only" note into a gold pill + urgency line
+  - Added a subtle arrow indicator on the CTA for directionality
+  - Inline short timer (24:00 → 00:00) to intensify micro‑urgency
+- CSS: larger but still compact CTA, stronger hover elevation, focus outline for accessibility
+
 
