@@ -32,6 +32,7 @@ MOBILE OPTIMIZATIONS:
 - Implementation grid stacks on mobile
 - Smaller fonts for readability
 - Bottom bar responsive layout
+  - Mobile bottom bar re‑tuned: left copy visible, button right‑aligned, slightly larger tap target for accessibility
 - Touch-friendly spacing
 
 Previous Updates - INSANE Conversion Upgrade (2025‑08‑14)
@@ -101,5 +102,13 @@ Numerology/Conversion Micro‑Decisions
 
 Sync & Index
 - Please run a codebase sync/index in Cursor after this change so new sections are discoverable.
+
+2025‑08‑16 — CTA Link + Bottom Bar Update
+- Updated all CTA `href` targets to `https://superprofile.bio/vp/Ai-empire`.
+- Adjusted bottom purchase bar on mobile:
+  - Left text: “Launch today • 7 of 50 left • Razorpay‑secure”
+  - Button right‑aligned; padding 7px×12px; radius 6px; text size 0.85rem
+  - Maintains ultra‑compact height; preserves no‑price rule on bar
+- Synced and pushed to `main`.
 
 
