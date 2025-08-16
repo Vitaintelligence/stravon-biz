@@ -1874,7 +1874,7 @@ p {
     50% { transform: scale(1.05); }
 }
 
-.bottom-cta-button { background: #FF4D3D; color: #fff; padding: 10px 22px; border-radius: 6px; text-decoration: none; font-weight: 800; display: flex; flex-direction: column; align-items: center; gap: 1px; transition: all 0.2s ease; box-shadow: 0 3px 10px rgba(255, 77, 61, 0.3); }
+.bottom-cta-button { background: #FF4D3D; color: #fff; padding: 6px 12px; border-radius: 4px; text-decoration: none; font-weight: 800; display: flex; flex-direction: column; align-items: center; gap: 0; transition: all 0.2s ease; box-shadow: 0 2px 6px rgba(255, 77, 61, 0.3); }
 
 
 
@@ -1883,7 +1883,7 @@ p {
     background: #E63A2E;
 }
 
-.cta-text { font-size: 0.95rem; letter-spacing: 0.2px; }
+.cta-text { font-size: 0.8rem; letter-spacing: 0; }
 
 .cta-timer { font-size: 0.7rem; opacity: 0.8; }
 
@@ -2432,3 +2432,11 @@ p {
         font-size: 0.9rem;
     }
 }
+
+.cta-price-note { text-align: center; margin-top: 8px; color: #c7d0d9; font-size: 0.95rem; }
+
+.bottom-copy { color: #c7d0d9; font-size: 0.85rem; }
+
+.bottom-cta-button { padding: 4px 8px; border-radius: 4px; }
+
+.cta-text { font-size: 0.75rem; }
