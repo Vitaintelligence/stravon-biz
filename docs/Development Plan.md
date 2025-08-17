@@ -115,6 +115,10 @@ Sync & Index
 - Updated all CTAs to `https://superprofile.bio/vp/689b500ce2d96f0013494b6a` per request
 - Bottom bar modernization retained
 
+ - 2025‑08‑17 — CTA Link Revert (Ai-empire)
+ - Switched all CTAs back to `https://superprofile.bio/vp/Ai-empire` per request
+ - Pushed to `main`.
+
 2025‑08‑16 — Bottom Bar Refinement Pass
 - Reworked bottom bar layout: live viewer stack (number + label), compact microcopy, tiny CTA on right
 - Visual clean-up: solid translucent black (no gradient), subtle blur, soft top border, softer shadow
