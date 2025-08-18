@@ -125,6 +125,13 @@ Sync & Index
   - Reverted all CTAs back to `https://superprofile.bio/vp/Ai-empire` per request
   - Added compact floating WhatsApp support button (bottom-right) linking to `wa.me/918968037352`; placed above bottom bar and responsive on mobile
   - Added pre-filled WhatsApp message for one-tap outreach: "Hi, I'm interested in buying the AI empire pack, can you provide more details"
+  - Conversion upgrades shipped:
+    - Mini sticky bar after 45s with 5‑min timer and compact CTA
+    - Exit‑intent mini modal (desktop) with spots counter
+    - Micro‑CTA links after major sections
+    - Session‑scoped spots left (decrements once, floor 3)
+    - UPI emphasis line under final CTA
+    - Lazy loading + explicit dimensions on proof/playbook images for CLS
 
 2025‑08‑16 — Bottom Bar Refinement Pass
 - Reworked bottom bar layout: live viewer stack (number + label), compact microcopy, tiny CTA on right
