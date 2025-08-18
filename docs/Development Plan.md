@@ -124,6 +124,7 @@ Sync & Index
   - Will revert after the window if instructed
   - Reverted all CTAs back to `https://superprofile.bio/vp/Ai-empire` per request
   - Added compact floating WhatsApp support button (bottom-right) linking to `wa.me/918968037352`; placed above bottom bar and responsive on mobile
+  - Added pre-filled WhatsApp message for one-tap outreach: "Hi, I'm interested in buying the AI empire pack, can you provide more details"
 
 2025‑08‑16 — Bottom Bar Refinement Pass
 - Reworked bottom bar layout: live viewer stack (number + label), compact microcopy, tiny CTA on right
