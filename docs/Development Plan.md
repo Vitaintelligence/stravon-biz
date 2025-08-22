@@ -133,6 +133,7 @@ Sync & Index
     - UPI emphasis line under final CTA
     - Lazy loading + explicit dimensions on proof/playbook images for CLS
   - Copy fine‑tune: Trust stat adjusted to "⭐ 4.9/5 (847 Reviews)" to align with numerology and simplify social proof.
+  - CTA links updated to `https://superprofile.bio/vp/Yt7kVv1m` for temporary testing.
 
 2025‑08‑16 — Bottom Bar Refinement Pass
 - Reworked bottom bar layout: live viewer stack (number + label), compact microcopy, tiny CTA on right
