@@ -15,25 +15,43 @@
 
     <!-- Meta Pixel Code -->
     <script>
-        !function(f,b,e,v,n,t,s){
-            if(f.fbq)return;
-            n=f.fbq=function(){
-                n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)
-            };
-            if(!f._fbq)f._fbq=n;
-            n.push=n;n.loaded=!0;n.version='2.0';
-            n.queue=[];
-            t=b.createElement(e);t.async=!0;
-            t.src=v;
-            s=b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t,s)
-        }(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-        
-        fbq('init', '746870401279203');
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1345182150506813');
         fbq('track', 'PageView');
+        
+        // Track scroll depth
+        let scrollTracked = false;
+        window.addEventListener('scroll', function() {
+            if (!scrollTracked && window.scrollY > document.body.scrollHeight * 0.5) {
+                fbq('track', 'ViewContent', {
+                    content_name: 'AI Empire Pack Landing Page',
+                    content_category: 'Product Page'
+                });
+                scrollTracked = true;
+            }
+        });
+        
+        // Track CTA clicks
+        function trackCTAClick(ctaType, ctaLocation) {
+            fbq('track', 'InitiateCheckout', {
+                content_name: 'AI Empire Pack',
+                content_category: 'Digital Product',
+                value: 997,
+                currency: 'INR',
+                cta_type: ctaType,
+                cta_location: ctaLocation
+            });
+            
+            // Also track as Lead event
+            fbq('track', 'Lead', {
+                content_name: 'AI Empire Pack Interest',
+                value: 997,
+                currency: 'INR'
+            });
+        }
     </script>
     <noscript>
-        <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=746870401279203&ev=PageView&noscript=1"/>
+        <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1345182150506813&ev=PageView&noscript=1"/>
     </noscript>
     <!-- End Meta Pixel Code -->
 </head>
@@ -57,7 +75,7 @@
             <span class="mini-text">⏳ Limited seats today</span>
             <span class="mini-sep">•</span>
             <span class="mini-timer" id="mini-timer">04:59</span>
-                            <a href="https://superprofile.bio/vp/Yt7kVv1m" class="mini-sticky-cta" target="_blank" rel="noopener noreferrer">Get Access</a>
+                            <a href="https://superprofile.bio/vp/Yt7kVv1m" class="mini-sticky-cta" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('sticky_bar', 'top_mini_bar')">Get Access</a>
             <button class="mini-close" id="mini-close" aria-label="Close">×</button>
         </div>
     </div>
@@ -90,7 +108,7 @@
             </div>
         </div>
 
-                <a href="https://superprofile.bio/vp/Yt7kVv1m" class="cta-button primary-cta" id="main-cta" target="_blank" rel="noopener noreferrer"><span class="cta-main">Get Instant Access</span><span class="cta-sub">🔒 Razorpay‑secured • UPI/Cards/Netbanking</span></a>
+                <a href="https://superprofile.bio/vp/Yt7kVv1m" class="cta-button primary-cta" id="main-cta" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('primary_cta', 'hero_section')"><span class="cta-main">Get Instant Access</span><span class="cta-sub">🔒 Razorpay‑secured • UPI/Cards/Netbanking</span></a>
             <div class="cta-price-note cta-offer">
                 <span class="cta-offer-pill">Today only: <s style="color:#999;">₹9,999</s> <strong style="color:#e63946;">₹997</strong> — lifetime access</span>
                 <span class="cta-offer-urgency">Ends in <span class="cta-timer-inline">24:00</span> • 7 spots at this price</span>
@@ -192,7 +210,7 @@
                     <p>Our stack shipped <strong>172 automations</strong>, <strong>600M B2B leads</strong>, <strong>10M tested hot leads</strong>, WhatsApp + Voice AI, and the playbooks to execute in days, not months.</p>
             </div>
             </details>
-                            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer">Get access now →</a></p>
+                            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('text_link', 'why_now_section')">Get access now →</a></p>
         </div>
     </section>
 
@@ -208,7 +226,7 @@
                 <li><strong>Hours 6–8:</strong> Book your first discovery call using the script</li>
                 <li><strong>Day End:</strong> Review quick wins checklist; schedule Day‑2 follow‑ups</li>
             </ul>
-                            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer">Start now →</a></p>
+                            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('text_link', 'first24_section')">Start now →</a></p>
         </div>
     </section>
 
@@ -245,7 +263,7 @@
                     <div class="bank-statement-item"><img src="assets/bank statement/8.png" alt="Bank Statement 4" class="bank-statement-image" loading="lazy" width="640" height="400"><div class="bank-overlay"><h4>Automation Profits</h4><p>Passive Income</p></div></div>
                     <div class="bank-statement-item"><img src="assets/bank statement/9.png" alt="Bank Statement 5" class="bank-statement-image" loading="lazy" width="640" height="400"><div class="bank-overlay"><h4>Success Story</h4><p>Real Bank Proof</p></div></div>
                             </div>
-                <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer">I want these results →</a></p>
+                <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('text_link', 'proof_section')">I want these results →</a></p>
                         </div>
                             </div>
     </section>
@@ -336,7 +354,7 @@
                 <p class="risk-text">We already paid <strong>₹8,00,000+</strong> for this data. We already tested every automation. We removed the failures.</p>
                 <p class="risk-punch">If you can't succeed with this… <span class="highlight">nothing else will work for you.</span></p>
                     </div>
-            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer">Unlock everything now →</a></p>
+            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('text_link', 'implementation_section')">Unlock everything now →</a></p>
         </div>
     </section>
 
@@ -407,7 +425,7 @@
                 </div>
             </div>
         </div>
-        <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer">See inside + get access →</a></p>
+        <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('text_link', 'product_showcase')">See inside + get access →</a></p>
     </section>
 
     <!-- What's Inside -->
@@ -543,7 +561,7 @@
                     <img src="assets/graphics/graphic.png" alt="Community Chat Preview" class="inner-image">
                 </div>
             </div>
-            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer">Join the tribe →</a></p>
+            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('text_link', 'inner_circle')">Join the tribe →</a></p>
         </div>
     </section>
 
@@ -608,7 +626,7 @@
                     </tbody>
                 </table>
             </div>
-            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer">Choose the smart way →</a></p>
+            <p class="micro-cta-link"><a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('text_link', 'comparison_table')">Choose the smart way →</a></p>
         </div>
     </section>
 
@@ -771,7 +789,7 @@
             <p class="final-message">This is not a course. It's your new arsenal.</p>
 
             <div class="final-cta-container">
-                <a href="https://superprofile.bio/vp/Yt7kVv1m" class="cta-button primary-cta mega-cta" target="_blank" rel="noopener noreferrer">
+                <a href="https://superprofile.bio/vp/Yt7kVv1m" class="cta-button primary-cta mega-cta" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('mega_cta', 'final_section')">
                     <span class="cta-main">Unlock The AI Empire</span>
                     <span class="cta-sub">Secure payment • Instant access</span>
                 </a>
@@ -882,7 +900,7 @@
                 </div>
                 <div class="bottom-copy">Launch today • <span id="spots-left-display">7</span> of 50 left • Razorpay‑secure</div>
             </div>
-            <a href="https://superprofile.bio/vp/Yt7kVv1m" class="bottom-cta-button pulse-animation" target="_blank" rel="noopener noreferrer">
+            <a href="https://superprofile.bio/vp/Yt7kVv1m" class="bottom-cta-button pulse-animation" target="_blank" rel="noopener noreferrer" onclick="trackCTAClick('bottom_cta', 'footer_section')">
                 <span class="cta-text">GRAB YOUR SPOT NOW</span>
                 <span class="cta-timer">Before Price Jumps</span>
             </a>
@@ -895,7 +913,7 @@
             <button class="mini-close" id="exit-close" aria-label="Close">×</button>
             <h3 id="exit-title">Before you go…</h3>
             <p>Only <strong><span id="exit-spots">7</span></strong> spots left today. Grab access now and lock the launch price.</p>
-            <a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" class="exit-intent-cta">Get Instant Access</a>
+            <a href="https://superprofile.bio/vp/Yt7kVv1m" target="_blank" rel="noopener noreferrer" class="exit-intent-cta" onclick="trackCTAClick('exit_intent', 'exit_popup')">Get Instant Access</a>
         </div>
     </div>
 
@@ -1097,9 +1115,65 @@
             }
         }
 
+        // Track video/GIF interactions
+        function trackMediaInteraction(mediaType, mediaName) {
+            fbq('track', 'ViewContent', {
+                content_name: mediaName,
+                content_category: 'Product Demo',
+                content_type: mediaType
+            });
+        }
+        
+        // Track FAQ interactions
+        function trackFAQClick(question) {
+            fbq('track', 'ViewContent', {
+                content_name: 'FAQ Interaction',
+                content_category: 'Support',
+                question: question
+            });
+        }
+        
+        // Track time on page milestones
+        let timeTrackers = [30, 60, 120, 300]; // 30s, 1min, 2min, 5min
+        timeTrackers.forEach(seconds => {
+            setTimeout(() => {
+                fbq('track', 'ViewContent', {
+                    content_name: 'Time on Page',
+                    content_category: 'Engagement',
+                    time_spent: seconds + ' seconds'
+                });
+            }, seconds * 1000);
+        });
+
         document.addEventListener('DOMContentLoaded', function () {
             startCountdown();
             initConversionTracking();
+            
+            // Track product image gallery interactions
+            const thumbnails = document.querySelectorAll('.thumbnail-item');
+            thumbnails.forEach((thumb, index) => {
+                thumb.addEventListener('click', function() {
+                    const title = this.getAttribute('data-title') || 'Product Image';
+                    trackMediaInteraction('image', title);
+                });
+            });
+            
+            // Track GIF plays
+            const gifPlaceholders = document.querySelectorAll('.gif-placeholder');
+            gifPlaceholders.forEach(placeholder => {
+                placeholder.addEventListener('click', function() {
+                    const gifSrc = this.getAttribute('data-gif');
+                    trackMediaInteraction('gif', gifSrc);
+                });
+            });
+            
+            // Track FAQ clicks
+            const faqItems = document.querySelectorAll('.faq-item summary');
+            faqItems.forEach(summary => {
+                summary.addEventListener('click', function() {
+                    trackFAQClick(this.textContent);
+                });
+            });
             initAnnouncementRotator();
             animateViewers();
             updateTimerDisplay();
