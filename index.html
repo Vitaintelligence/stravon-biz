@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="facebook-domain-verification" content="azbi88nyp0m73fr945qbjim45vswn9" />
+    <meta name="facebook-domain-verification" content="n9v4y6qf4pgj2vi39rwouhqeg6gatb" />
     <title>AI Empire Pack - Your 2025 Freedom Blueprint</title>
     <link rel="icon" type="image/png" href="assets/prodimgs/prodimg1.png">
     <link rel="shortcut icon" type="image/png" href="assets/prodimgs/prodimg1.png">
@@ -19,20 +20,40 @@
         fbq('init', '1345182150506813');
         fbq('track', 'PageView');
         
-        // Track scroll depth
+        // Enhanced ViewContent tracking for scroll depth
         let scrollTracked = false;
+        let viewContentTracked = false;
+        
         window.addEventListener('scroll', function() {
-            if (!scrollTracked && window.scrollY > document.body.scrollHeight * 0.5) {
+            const scrollPercent = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+            
+            // Track ViewContent when user scrolls 50% of the page
+            if (!viewContentTracked && scrollPercent > 50) {
                 fbq('track', 'ViewContent', {
                     content_name: 'AI Empire Pack Landing Page',
-                    content_category: 'Product Page'
+                    content_category: 'Product Page',
+                    content_type: 'product',
+                    value: 997,
+                    currency: 'INR'
+                });
+                viewContentTracked = true;
+            }
+            
+            // Track Lead when user scrolls 75% of the page (showing high interest)
+            if (!scrollTracked && scrollPercent > 75) {
+                fbq('track', 'Lead', {
+                    content_name: 'AI Empire Pack High Interest',
+                    content_category: 'Product Interest',
+                    value: 997,
+                    currency: 'INR'
                 });
                 scrollTracked = true;
             }
         });
         
-        // Track CTA clicks
+        // Enhanced CTA click tracking
         function trackCTAClick(ctaType, ctaLocation) {
+            // Track InitiateCheckout for all CTA clicks
             fbq('track', 'InitiateCheckout', {
                 content_name: 'AI Empire Pack',
                 content_category: 'Digital Product',
@@ -42,9 +63,62 @@
                 cta_location: ctaLocation
             });
             
-            // Also track as Lead event
+            // Track Lead event for CTA clicks (as you mentioned)
             fbq('track', 'Lead', {
-                content_name: 'AI Empire Pack Interest',
+                content_name: 'AI Empire Pack CTA Click',
+                content_category: 'Product Interest',
+                value: 997,
+                currency: 'INR',
+                cta_type: ctaType,
+                cta_location: ctaLocation
+            });
+        }
+        
+        // Track time-based engagement
+        setTimeout(function() {
+            fbq('track', 'ViewContent', {
+                content_name: 'AI Empire Pack - 30 Second Engagement',
+                content_category: 'Product Engagement',
+                value: 997,
+                currency: 'INR'
+            });
+        }, 30000);
+        
+        setTimeout(function() {
+            fbq('track', 'Lead', {
+                content_name: 'AI Empire Pack - 2 Minute Engagement',
+                content_category: 'High Interest',
+                value: 997,
+                currency: 'INR'
+            });
+        }, 120000);
+        
+        // Track specific page sections
+        function trackSectionView(sectionName) {
+            fbq('track', 'ViewContent', {
+                content_name: sectionName,
+                content_category: 'Page Section',
+                value: 997,
+                currency: 'INR'
+            });
+        }
+        
+        // Track FAQ interactions as Lead events
+        function trackFAQInteraction(question) {
+            fbq('track', 'Lead', {
+                content_name: 'FAQ Interaction',
+                content_category: 'Support Interest',
+                value: 997,
+                currency: 'INR',
+                question: question
+            });
+        }
+        
+        // Track product image views
+        function trackProductView(imageName) {
+            fbq('track', 'ViewContent', {
+                content_name: imageName,
+                content_category: 'Product Gallery',
                 value: 997,
                 currency: 'INR'
             });
@@ -940,7 +1014,7 @@
         function trackConversion(eventName) {
             if (typeof fbq !== 'undefined') {
                 fbq('track', eventName);
-                console.log('Meta Pixel: Tracked ' + eventName + ' with ID: 746870401279203');
+                console.log('Meta Pixel: Tracked ' + eventName + ' with ID: 1345182150506813');
             } else {
                 console.log('Meta Pixel: fbq not available');
             }
@@ -958,7 +1032,7 @@
                         fbq('track', 'AddToCart', {
                             content_name: 'AI Empire Pack',
                             content_category: 'AI Tools',
-                            value: 499,
+                            value: 997,
                             currency: 'INR'
                         });
 
@@ -967,13 +1041,13 @@
                             button_text: this.textContent.trim(),
                             page_section: this.closest('section')?.className || 'unknown',
                             destination: 'SuperProfile Purchase Page',
-                            pixel_id: '746870401279203'
+                            pixel_id: '1345182150506813'
                         });
                         
                         // Track Lead event for retargeting
                         fbq('track', 'Lead', {
                             content_name: 'AI Empire Pack Interest',
-                            value: 499,
+                            value: 997,
                             currency: 'INR'
                         });
                     }
@@ -1120,15 +1194,19 @@
             fbq('track', 'ViewContent', {
                 content_name: mediaName,
                 content_category: 'Product Demo',
-                content_type: mediaType
+                content_type: mediaType,
+                value: 997,
+                currency: 'INR'
             });
         }
         
         // Track FAQ interactions
         function trackFAQClick(question) {
-            fbq('track', 'ViewContent', {
+            fbq('track', 'Lead', {
                 content_name: 'FAQ Interaction',
-                content_category: 'Support',
+                content_category: 'Support Interest',
+                value: 997,
+                currency: 'INR',
                 question: question
             });
         }
@@ -1140,7 +1218,9 @@
                 fbq('track', 'ViewContent', {
                     content_name: 'Time on Page',
                     content_category: 'Engagement',
-                    time_spent: seconds + ' seconds'
+                    time_spent: seconds + ' seconds',
+                    value: 997,
+                    currency: 'INR'
                 });
             }, seconds * 1000);
         });
@@ -1154,7 +1234,7 @@
             thumbnails.forEach((thumb, index) => {
                 thumb.addEventListener('click', function() {
                     const title = this.getAttribute('data-title') || 'Product Image';
-                    trackMediaInteraction('image', title);
+                    trackProductView(title);
                 });
             });
             
@@ -1173,6 +1253,22 @@
                 summary.addEventListener('click', function() {
                     trackFAQClick(this.textContent);
                 });
+            });
+            
+            // Track section views using Intersection Observer
+            const sections = document.querySelectorAll('section');
+            const sectionObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const sectionName = entry.target.className || entry.target.id || 'Unknown Section';
+                        trackSectionView(sectionName);
+                        sectionObserver.unobserve(entry.target); // Only track once per section
+                    }
+                });
+            }, { threshold: 0.3 }); // Trigger when 30% of section is visible
+            
+            sections.forEach(section => {
+                sectionObserver.observe(section);
             });
             initAnnouncementRotator();
             animateViewers();
